@@ -885,6 +885,10 @@ venv.bak/
 *.parquet
 data/
 datasets/
+!package.json
+!package-lock.json
+!tsconfig.json
+!.eslintrc.json
 
 # ===== CUSTOM PROJECT FILES =====
 # Add any project-specific ignores here
@@ -915,3 +919,7 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# Project allows TypeScript utilities in lib/
+!lib/
+!lib/**/*.ts
